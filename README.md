@@ -31,7 +31,6 @@ Live Demo: [https://traveling-agency-pink.vercel.app/](https://traveling-agency-
 
 - **Smart Booking System** - Intuitive booking dialog with form validation (Zod + React Hook Form)
 - **Dynamic Filtering** - Real-time search and filter capabilities with URL state management
-- **Carousel Galleries** - Auto-playing image carousels with Embla
 - **Toast Notifications** - Beautiful feedback with Sonner
 - **Calendar Integration** - Date picking with react-day-picker
 - **Favorites Management** - Add/remove destinations with local storage persistence
