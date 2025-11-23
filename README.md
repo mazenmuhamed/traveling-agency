@@ -23,7 +23,6 @@ Live Demo: [https://traveling-agency-pink.vercel.app/](https://traveling-agency-
 ### 🎨 Modern User Experience
 
 - **Responsive Design** - Seamless experience across desktop, tablet, and mobile devices
-- **Dark Mode Support** - Built-in theme switching with next-themes
 - **Smooth Animations** - Powered by Motion (Framer Motion) for delightful interactions
 - **Accessibility First** - Built with Radix UI primitives ensuring WCAG compliance
 - **Favorites System** - Save and manage your dream destinations with localStorage persistence
