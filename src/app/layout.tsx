@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Outfit } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 
 import { Toaster } from '@/components/ui/sonner'
 import { toastOptions } from '@/lib/constants'
@@ -43,6 +44,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={font.variable}>
         {children}
+        <Analytics />
         <Toaster toastOptions={toastOptions} />
       </body>
     </html>
